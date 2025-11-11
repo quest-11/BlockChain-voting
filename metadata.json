@@ -1,0 +1,5 @@
+{
+  "name": "BlockVote - Decentralized Voting DApp",
+  "description": "A secure and transparent voting application built on the Ethereum blockchain. Users can connect their MetaMask wallet to vote for candidates, and an admin can manage the election process.",
+  "requestFramePermissions": []
+}
